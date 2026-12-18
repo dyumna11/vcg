@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[484,[],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[484,[],"ViewportBoundary"]
+8:I[484,[],"MetadataBoundary"]
+9:I[6869,[],"IconMark"]
+b:I[7121,[],""]
+c:I[4581,[],""]
+f:I[4317,["177","static/chunks/app/layout-97f8e351ef7bbcad.js"],"Analytics"]
+:HL["/_next/static/css/7b9f96520cc1a7f1.css","style"]
+6:X
+e:X
+e:C
+0:{"buildId":"ESMdlwu87-xBZpREDfaCy","data":[{"rsc":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dyumna Negi | AI/ML & Software Engineer"}],["$","meta","1",{"name":"description","content":"Portfolio of Dyumna Negi, an AI/ML Engineer and Software Engineer building intelligent systems and full-stack applications."}],["$","meta","2",{"name":"author","content":"Dyumna Negi"}],["$","meta","3",{"name":"keywords","content":"AI,Machine Learning,Software Engineer,Portfolio,Next.js,React,TypeScript,FastAPI,PyTorch,NLP,Computer Vision"}],["$","meta","4",{"property":"og:title","content":"Dyumna Negi | AI/ML & Software Engineer"}],["$","meta","5",{"property":"og:description","content":"I build scalable AI applications, full-stack products, and intelligent systems that solve real-world problems."}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Dyumna Negi | AI/ML & Software Engineer"}],["$","meta","10",{"name":"twitter:description","content":"I build scalable AI applications, full-stack products, and intelligent systems that solve real-world problems."}],["$","link","11",{"rel":"icon","href":"/favicon.ico?603d046c9a6fdfbb","type":"image/x-icon","sizes":"16x16"}],["$","$L9","12",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@a","staleTime":"$6","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"isPartial":"$@d","staleTime":"$6","varyParams":"$e"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/7b9f96520cc1a7f1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_7c7bf3 __variable_ded346 __variable_4dc837 h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col bg-[#F8FAFC] text-[#0F172A] font-sans selection:bg-indigo-100 selection:text-indigo-950","children":[["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}],["$","$Lf",null,{}]]}]}]]}],"isPartial":"$@10","staleTime":"$6","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@11","rootVaryParams":null,"needsRuntimeRequest":"$@12"}
+4:null
+6:300
+12:true
+6:C
+11:0
+a:"$undefined"
+d:"$undefined"
+10:"$undefined"
+5:"$undefined"

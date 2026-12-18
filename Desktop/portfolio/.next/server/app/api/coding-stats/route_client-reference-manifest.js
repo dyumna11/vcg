@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/coding-stats/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/Users/dyumnanegi/Desktop/portfolio/src/app/api/coding-stats/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

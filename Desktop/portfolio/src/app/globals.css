@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-indigo: #4F46E5;
+  --color-primary-blue: #2563EB;
+  --color-accent-sky: #0EA5E9;
+  --color-accent-emerald: #10B981;
+  --color-accent-amber: #F59E0B;
+  --color-surface-canvas: #F8FAFC;
+  --color-surface-muted: #F1F5F9;
+  --color-ink-primary: #0F172A;
+  --color-ink-secondary: #475569;
+  --color-ink-muted: #64748B;
+  --color-border-subtle: #E2E8F0;
+
+  --font-serif: var(--font-serif), Cormorant Garamond, Georgia, serif;
+  --font-sans: var(--font-sans), Inter, system-ui, sans-serif;
+  --font-mono: var(--font-mono), JetBrains Mono, monospace;
+}
+
+:root {
+  --background: #F8FAFC;
+  --foreground: #0F172A;
+}
+
+html.dark {
+  --background: #090D16;
+  --foreground: #F1F5F9;
+  color-scheme: dark;
+}
+
+/* Base resets & styles */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #090D16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+  border: 2px solid #F1F5F9;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-color: #090D16;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6366F1;
+}
+
+/* Custom selection styling */
+::selection {
+  background: rgba(79, 70, 229, 0.15);
+  color: #1E1B4B;
+}
+
+html.dark ::selection {
+  background: rgba(99, 102, 241, 0.35);
+  color: #FFFFFF;
+}
+
+/* Card Shadows & Surfaces */
+.paper-card {
+  background-color: #FFFFFF;
+  color: #0F172A;
+  box-shadow: 
+    0 1px 3px rgba(15, 23, 42, 0.04),
+    0 8px 24px rgba(15, 23, 42, 0.06);
+  border: 1px solid #E2E8F0;
+}
+
+html.dark .paper-card {
+  background-color: #0F172A;
+  color: #F1F5F9;
+  border-color: #1E293B;
+}
+
+/* Light Glass Panels */
+.light-glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+}
+
+html.dark .light-glass-panel {
+  background: rgba(15, 23, 42, 0.85);
+  border-color: rgba(30, 41, 59, 0.9);
+}
+
+/* Subtle dot grid for engineering surfaces */
+.surface-dotgrid {
+  background-image: radial-gradient(rgba(99, 102, 241, 0.16) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+html.dark .surface-dotgrid {
+  background-image: radial-gradient(rgba(129, 140, 248, 0.16) 1px, transparent 1px);
+}
+
+/* Typography Helpers */
+.font-serif {
+  font-family: var(--font-serif), serif;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
